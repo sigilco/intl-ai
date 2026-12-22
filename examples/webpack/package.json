@@ -15,8 +15,8 @@
     "ts-loader": "9.5.7",
     "ts-node": "10.9.2",
     "typescript": "catalog:",
-    "webpack": "5.106.2",
-    "webpack-cli": "7.0.2"
+    "webpack": "5.114.1",
+    "webpack-cli": "7.3.3"
   },
   "engines": {
     "node": "^22.18.0 || >=24"
